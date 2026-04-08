@@ -1,0 +1,13 @@
+{
+  "name": "notes-management-system",
+  "version": "1.0.0",
+  "description": "Simple Notes Management System — TypeScript OOP Assignment",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
